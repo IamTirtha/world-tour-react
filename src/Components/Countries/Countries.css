@@ -1,0 +1,30 @@
+.country-card{
+    background-color: black;
+    border: 2px solid red;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
+}
+
+.country-card p{
+    gap: 10px;
+}
+
+.btn-visit{
+    margin: 30px;
+    padding: 10px;
+    border: 2px solid gray;
+    border-radius: 30px;
+}
+
+.country-name{
+    font-size: 24px;
+    color: rgb(119, 119, 231);
+}
+
+.countries-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
