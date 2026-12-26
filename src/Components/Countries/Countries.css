@@ -10,12 +10,12 @@
     gap: 10px;
 }
 
-.btn-visit{
+/* .btn-visit{
     margin: 30px;
     padding: 10px;
     border: 2px solid gray;
     border-radius: 30px;
-}
+} */
 
 .country-name{
     font-size: 24px;
@@ -27,4 +27,21 @@
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
     padding: 20px;
+}
+
+.btn-visited{
+    background-color: green;
+    color: aliceblue;
+    margin: 30px;
+    padding: 10px;
+    border: none;
+    border-radius: 30px;
+}
+.btn-not-visited{
+    background-color: red;
+    color: aliceblue;
+    margin: 30px;
+    padding: 10px;
+    border: none;
+    border-radius: 30px;
 }
